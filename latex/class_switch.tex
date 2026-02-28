@@ -1,0 +1,69 @@
+\doxysection{Switch Class Reference}
+\hypertarget{class_switch}{}\label{class_switch}\index{Switch@{Switch}}
+
+
+\doxylink{class_switch}{Switch} class that parses config, generates requests, and routes them.  
+
+
+
+
+{\ttfamily \+\#include $<$Switch.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_switch_a270e14abcd0b6e9242665c08dee93401}{Switch}} (int servers, int cycles, std::\+string config\+\_\+file)
+\begin{DoxyCompactList}\small\item\em Initializes the switch using user inputs and a configuration file. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_switch_aa19e0e548c4d2d5c75615bbc34dc7cef}{generate\+Initial\+Queue}} (int servers\+\_\+per\+\_\+lb)
+\begin{DoxyCompactList}\small\item\em Generates the initial surge of requests and routes them. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_switch_a316bec53dfa11def970f561ffef0274f}{run\+Simulation}} ()
+\begin{DoxyCompactList}\small\item\em Runs the main simulation loop for both load balancers. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\doxylink{class_switch}{Switch} class that parses config, generates requests, and routes them. 
+
+\label{doc-constructors}
+\Hypertarget{class_switch_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_switch_a270e14abcd0b6e9242665c08dee93401}\index{Switch@{Switch}!Switch@{Switch}}
+\index{Switch@{Switch}!Switch@{Switch}}
+\doxysubsubsection{\texorpdfstring{Switch()}{Switch()}}
+{\footnotesize\ttfamily \label{class_switch_a270e14abcd0b6e9242665c08dee93401} 
+Switch::\+\+Switch (\begin{DoxyParamCaption}\item[{int}]{servers}{, }\item[{int}]{cycles}{, }\item[{std::\+string}]{config\+\_\+file}{}\end{DoxyParamCaption})}
+
+
+
+Initializes the switch using user inputs and a configuration file. 
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_switch_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_switch_aa19e0e548c4d2d5c75615bbc34dc7cef}\index{Switch@{Switch}!generateInitialQueue@{generateInitialQueue}}
+\index{generateInitialQueue@{generateInitialQueue}!Switch@{Switch}}
+\doxysubsubsection{\texorpdfstring{generateInitialQueue()}{generateInitialQueue()}}
+{\footnotesize\ttfamily \label{class_switch_aa19e0e548c4d2d5c75615bbc34dc7cef} 
+void Switch::\+generate\+Initial\+Queue (\begin{DoxyParamCaption}\item[{int}]{servers\+\_\+per\+\_\+lb}{}\end{DoxyParamCaption})}
+
+
+
+Generates the initial surge of requests and routes them. 
+
+\Hypertarget{class_switch_a316bec53dfa11def970f561ffef0274f}\index{Switch@{Switch}!runSimulation@{runSimulation}}
+\index{runSimulation@{runSimulation}!Switch@{Switch}}
+\doxysubsubsection{\texorpdfstring{runSimulation()}{runSimulation()}}
+{\footnotesize\ttfamily \label{class_switch_a316bec53dfa11def970f561ffef0274f} 
+void Switch::\+run\+Simulation (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Runs the main simulation loop for both load balancers. 
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_switch_8h}{Switch.\+h}}\item 
+\doxymbox{\hyperlink{_switch_8cpp}{Switch.\+cpp}}\end{DoxyCompactItemize}

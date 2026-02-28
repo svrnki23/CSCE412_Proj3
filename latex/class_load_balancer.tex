@@ -1,0 +1,89 @@
+\doxysection{Load\+Balancer Class Reference}
+\hypertarget{class_load_balancer}{}\label{class_load_balancer}\index{LoadBalancer@{LoadBalancer}}
+
+
+Manages a queue of requests and a pool of web servers.  
+
+
+
+
+{\ttfamily \+\#include $<$Load\+Balancer.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_load_balancer_ab7e91d801cf54b1345f9adc731f4b062}{Load\+Balancer}} (std::\+string lb\+\_\+name)
+\item 
+void \doxymbox{\hyperlink{class_load_balancer_a345ae8934764565121300aa624ce7e1d}{initialize}} (int num\+\_\+servers, int cooldown)
+\item 
+void \doxymbox{\hyperlink{class_load_balancer_ac1e1ed080cba145743b288f0a5b21307}{add\+Request}} (\doxymbox{\hyperlink{struct_request}{Request}} req)
+\item 
+void \doxymbox{\hyperlink{class_load_balancer_a54542973e6f1d627df551fa7aeb66483}{record\+Starting\+Queue}} ()
+\item 
+void \doxymbox{\hyperlink{class_load_balancer_aff44540ffdb26bff9ff3cd890f667c5b}{adjust\+Servers}} ()
+\item 
+void \doxymbox{\hyperlink{class_load_balancer_a6bce6a222885011f395aaa71fcd72bfd}{process\+Cycle}} ()
+\item 
+void \doxymbox{\hyperlink{class_load_balancer_a6e6e125e38aa333c6955cecf87d67e7a}{print\+Summary}} (int min\+\_\+time, int max\+\_\+time)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Manages a queue of requests and a pool of web servers. 
+
+\label{doc-constructors}
+\Hypertarget{class_load_balancer_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_load_balancer_ab7e91d801cf54b1345f9adc731f4b062}\index{LoadBalancer@{LoadBalancer}!LoadBalancer@{LoadBalancer}}
+\index{LoadBalancer@{LoadBalancer}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{LoadBalancer()}{LoadBalancer()}}
+{\footnotesize\ttfamily \label{class_load_balancer_ab7e91d801cf54b1345f9adc731f4b062} 
+Load\+Balancer::\+\+Load\+Balancer (\begin{DoxyParamCaption}\item[{std::\+string}]{lb\+\_\+name}{}\end{DoxyParamCaption})}
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_load_balancer_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_load_balancer_ac1e1ed080cba145743b288f0a5b21307}\index{LoadBalancer@{LoadBalancer}!addRequest@{addRequest}}
+\index{addRequest@{addRequest}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{addRequest()}{addRequest()}}
+{\footnotesize\ttfamily \label{class_load_balancer_ac1e1ed080cba145743b288f0a5b21307} 
+void Load\+Balancer::\+add\+Request (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{struct_request}{Request}}}]{req}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_load_balancer_aff44540ffdb26bff9ff3cd890f667c5b}\index{LoadBalancer@{LoadBalancer}!adjustServers@{adjustServers}}
+\index{adjustServers@{adjustServers}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{adjustServers()}{adjustServers()}}
+{\footnotesize\ttfamily \label{class_load_balancer_aff44540ffdb26bff9ff3cd890f667c5b} 
+void Load\+Balancer::\+adjust\+Servers (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_load_balancer_a345ae8934764565121300aa624ce7e1d}\index{LoadBalancer@{LoadBalancer}!initialize@{initialize}}
+\index{initialize@{initialize}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{initialize()}{initialize()}}
+{\footnotesize\ttfamily \label{class_load_balancer_a345ae8934764565121300aa624ce7e1d} 
+void Load\+Balancer::\+initialize (\begin{DoxyParamCaption}\item[{int}]{num\+\_\+servers}{, }\item[{int}]{cooldown}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_load_balancer_a6e6e125e38aa333c6955cecf87d67e7a}\index{LoadBalancer@{LoadBalancer}!printSummary@{printSummary}}
+\index{printSummary@{printSummary}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{printSummary()}{printSummary()}}
+{\footnotesize\ttfamily \label{class_load_balancer_a6e6e125e38aa333c6955cecf87d67e7a} 
+void Load\+Balancer::\+print\+Summary (\begin{DoxyParamCaption}\item[{int}]{min\+\_\+time}{, }\item[{int}]{max\+\_\+time}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_load_balancer_a6bce6a222885011f395aaa71fcd72bfd}\index{LoadBalancer@{LoadBalancer}!processCycle@{processCycle}}
+\index{processCycle@{processCycle}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{processCycle()}{processCycle()}}
+{\footnotesize\ttfamily \label{class_load_balancer_a6bce6a222885011f395aaa71fcd72bfd} 
+void Load\+Balancer::\+process\+Cycle (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_load_balancer_a54542973e6f1d627df551fa7aeb66483}\index{LoadBalancer@{LoadBalancer}!recordStartingQueue@{recordStartingQueue}}
+\index{recordStartingQueue@{recordStartingQueue}!LoadBalancer@{LoadBalancer}}
+\doxysubsubsection{\texorpdfstring{recordStartingQueue()}{recordStartingQueue()}}
+{\footnotesize\ttfamily \label{class_load_balancer_a54542973e6f1d627df551fa7aeb66483} 
+void Load\+Balancer::\+record\+Starting\+Queue (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_load_balancer_8h}{Load\+Balancer.\+h}}\item 
+\doxymbox{\hyperlink{_load_balancer_8cpp}{Load\+Balancer.\+cpp}}\end{DoxyCompactItemize}

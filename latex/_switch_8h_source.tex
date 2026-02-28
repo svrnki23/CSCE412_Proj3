@@ -1,0 +1,33 @@
+\doxysection{Switch.\+h}
+\hypertarget{_switch_8h_source}{}\label{_switch_8h_source}\doxymbox{\hyperlink{_switch_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ SWITCH\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ SWITCH\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_load_balancer_8h}{LoadBalancer.h}}"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_switch_a270e14abcd0b6e9242665c08dee93401}{Switch}}\ \{}
+\DoxyCodeLine{00011\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00012\ \ \ \ \ \doxymbox{\hyperlink{class_load_balancer}{LoadBalancer}}\ lb\_processing;}
+\DoxyCodeLine{00013\ \ \ \ \ \doxymbox{\hyperlink{class_load_balancer}{LoadBalancer}}\ lb\_streaming;}
+\DoxyCodeLine{00014\ \ \ \ \ }
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{int}\ total\_cycles;}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keywordtype}{int}\ min\_task\_time;}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{int}\ max\_task\_time;}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{int}\ malicious\_blocked;}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \ \ \ \ std::string\ generateRandomIP();}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{bool}\ isIPBlocked(std::string\ ip);}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00025\ \ \ \ \ \doxymbox{\hyperlink{class_switch_a270e14abcd0b6e9242665c08dee93401}{Switch}}(\textcolor{keywordtype}{int}\ servers,\ \textcolor{keywordtype}{int}\ cycles,\ std::string\ config\_file);}
+\DoxyCodeLine{00026\ \ \ \ \ }
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_switch_aa19e0e548c4d2d5c75615bbc34dc7cef}{generateInitialQueue}}(\textcolor{keywordtype}{int}\ servers\_per\_lb);}
+\DoxyCodeLine{00029\ \ \ \ \ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_switch_a316bec53dfa11def970f561ffef0274f}{runSimulation}}();}
+\DoxyCodeLine{00032\ \};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
